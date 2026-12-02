@@ -1,4 +1,8 @@
-# CI/CD Tools and Practices Final Project Template
+# CI/CD Tools and Practices Final Project - Hit Counter Service
+
+Project name: **ci-cd-final-project**
+
+A Flask hit counter service built, tested and deployed with a CI/CD pipeline using GitHub Actions, Tekton and OpenShift Pipelines.
 
 This repository contains the template to be used for the Final Project for the Coursera course **CI/CD Tools and Practices**.
 
